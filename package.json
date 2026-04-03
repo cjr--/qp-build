@@ -6,7 +6,7 @@
   "dependencies": {
     "csso": "^4.2.0",
     "dotenv": "^10.0.0",
-    "glob": "^7.1.6",
+    "glob": "^13.0.6",
     "mustache": "^4.1.0",
     "qp-vue": "^1.0.26",
     "uglify-es": "^3.3.9"
